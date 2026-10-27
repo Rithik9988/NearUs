@@ -1,0 +1,31 @@
+﻿# Secrets and environment variables
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Frontend dependencies and build output
+**/node_modules/
+**/dist/
+
+# Java / Maven build output
+**/target/
+*.class
+
+# Logs and temporary test output
+*.log
+**/*-log.txt
+**/test-output.txt
+**/startup.log
+
+# IDE and local editor settings
+.idea/
+.vscode/
+**/.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

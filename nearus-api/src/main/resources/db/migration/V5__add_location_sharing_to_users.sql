@@ -1,0 +1,6 @@
+
+ALTER TABLE users
+    ADD COLUMN location_sharing_enabled BOOLEAN NOT NULL DEFAULT FALSE,
+    ADD COLUMN latitude DOUBLE PRECISION,
+    ADD COLUMN longitude DOUBLE PRECISION,
+    ADD COLUMN location_updated_at TIMESTAMPTZ;
