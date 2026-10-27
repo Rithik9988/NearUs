@@ -126,3 +126,4 @@ Run each command from its respective project directory.
 
 This project is under active development as a software engineering portfolio project.
 
+Development workflow: feature branches, commits, and pull requests.
